@@ -4,4 +4,4 @@ Welcome to the Typing (is) Nonsense wiki!
 - [Introduction]()
 
 # For Developers
-- [Development Environment]()
+- [[Development Environment|Development Environment]]
